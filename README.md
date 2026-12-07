@@ -53,7 +53,7 @@ Features that would normally need separate plugins ship inside the theme as nati
 
 - Plain PHP templates, one main stylesheet and a handful of small scripts. No page builder and no front-end framework.
 - Blocks are registered in the theme and rendered on the server.
-- A theme manifest lists every block and its fields. My [AI content system](https://github.com/cmd-naveen/lf-worker) reads that manifest, so it can only produce layouts the theme supports.
+- A theme manifest lists every block and its fields. My [AI content system](https://github.com/cmd-naveen/ai-content-agents) reads that manifest, so it can only produce layouts the theme supports.
 - Requires WordPress 6.0 and PHP 7.4 or later.
 
 ---
