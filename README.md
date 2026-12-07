@@ -4,7 +4,7 @@
 
 ---
 
-I build WordPress themes and plugins from scratch for the content sites I work on, in place of third-party themes and stacks of plugins. Each one is written for a specific job: fast pages, clean editorial layouts, and features the sites actually need.
+I build WordPress themes and plugins from scratch for the content sites I work on, in place of third-party themes and stacks of plugins. I design them and decide how they work, and the code is written with AI coding tools under my direction. Each one is written for a specific job: fast pages, clean editorial layouts, and features the sites actually need.
 
 Docs and screenshots only.
 
